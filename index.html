@@ -138,7 +138,16 @@
             <label>Phone number<input required name="phone" type="tel" placeholder="Your contact number"></label>
             <label>Service required<select name="service" required><option value="">Choose a service</option><option>Event dishwashing</option><option>Restaurant / hotel support</option><option>Outsourced dishwashing personnel</option><option>Household dishwashing</option><option>Catering / event clean-up</option><option>Other</option></select></label>
             <label>Service date<input name="date" type="date"></label>
-            <label class="full">Location<input name="location" placeholder="e.g. Ruaka%2C+Kiambu+County%2C+Kenya">Open Ruaka in Google Maps ↗</a></p>
+            <label class="full">Location<input name="location" placeholder="e.g. Ruaka, Nairobi, or nearby area"></label>
+            <label class="full">Tell us about the job<textarea name="details" placeholder="Event size, estimated guests, hours, number of workers or other details"></textarea></label>
+            <div class="full"><button class="btn" type="submit">Prepare Enquiry Email</button><p class="form-hint" id="formStatus">This opens your email app with the enquiry details filled in. Nothing is submitted automatically.</p></div>
+          </form>
+        </div>
+      </div>
+      <div style="margin-top:30px"><h3 style="color:var(--green)">Find our service area</h3>
+        <div class="map-wrap"><iframe title="Map centred on Ruaka, Kenya" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Ruaka%2C%20Kiambu%20County%2C%20Kenya&output=embed"></iframe></div>
+        <p class="map-caption">Map centred on Ruaka for service-area.</p>
+        <p><a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Ruaka%2C+Kiambu+County%2C+Kenya">Open Ruaka in Google Maps ↗</a></p>
       </div>
     </div></section>
 
@@ -147,7 +156,7 @@
 
   <footer><div class="container">
     <div class="footer-grid">
-      <div class="footer-brand"><img src="assets/emma-logo.png" alt="EMMA Dish Masters Services logo"><p>Professional dishwashing and hospitality support.<br><b>Clean Utensils. Better Service.</b></p></div>
+      <div class="footer-brand"><img src="emma-logo.png" alt="EMMA Dish Masters Services logo"><p>Professional dishwashing and hospitality support.<br><b>Clean Utensils. Better Service.</b></p></div>
       <div><h4>Explore</h4><div class="footer-links"><a href="#about">About Us</a><a href="#services">Our Services</a><a href="#gallery">Gallery</a><a href="#pricing">Pricing</a></div></div>
       <div><h4>Contact</h4><p>Ruaka, Kiambu County, Kenya<br>0180658368<br>emmadishmastersservices@gmail.com</p></div>
     </div>
@@ -180,4 +189,4 @@
     });
   </script>
 </body>
-            </html>
+  </html>
