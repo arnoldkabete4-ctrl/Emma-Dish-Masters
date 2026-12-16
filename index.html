@@ -138,4 +138,46 @@
             <label>Phone number<input required name="phone" type="tel" placeholder="Your contact number"></label>
             <label>Service required<select name="service" required><option value="">Choose a service</option><option>Event dishwashing</option><option>Restaurant / hotel support</option><option>Outsourced dishwashing personnel</option><option>Household dishwashing</option><option>Catering / event clean-up</option><option>Other</option></select></label>
             <label>Service date<input name="date" type="date"></label>
-            <label class="full">Location<input name="location" placeholder="e.g. Ruak
+            <label class="full">Location<input name="location" placeholder="e.g. Ruaka%2C+Kiambu+County%2C+Kenya">Open Ruaka in Google Maps ↗</a></p>
+      </div>
+    </div></section>
+
+    <div class="container" style="padding-bottom:70px"><div class="cta-band"><div><h2>Planning an event or need extra hands?</h2><p>Talk to EMMA Dish Masters Services about your requirements.</p></div><a class="btn" href="mailto:emmadishmastersservices@gmail.com?subject=Service%20Enquiry%20-%20EMMA%20Dish%20Masters">Make an Enquiry</a></div></div>
+  </main>
+
+  <footer><div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><img src="assets/emma-logo.png" alt="EMMA Dish Masters Services logo"><p>Professional dishwashing and hospitality support.<br><b>Clean Utensils. Better Service.</b></p></div>
+      <div><h4>Explore</h4><div class="footer-links"><a href="#about">About Us</a><a href="#services">Our Services</a><a href="#gallery">Gallery</a><a href="#pricing">Pricing</a></div></div>
+      <div><h4>Contact</h4><p>Ruaka, Kiambu County, Kenya<br>0180658368<br>emmadishmastersservices@gmail.com</p></div>
+    </div>
+    <div class="copyright"><span>© <span id="year"></span> EMMA Dish Masters Services. All rights reserved.</span><span>Website draft · Confirm business details before public launch.</span></div>
+  </div></footer>
+
+  <script>
+    const nav = document.getElementById('nav');
+    document.getElementById('menuBtn').addEventListener('click',()=>nav.classList.toggle('open'));
+    document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('bookingForm').addEventListener('submit',function(e){
+      e.preventDefault();
+      const d = new FormData(this);
+      const body = [
+        'Hello EMMA Dish Masters Services,',
+        '',
+        'I would like to request a quotation.',
+        'Name: '+(d.get('name')||''),
+        'Phone: '+(d.get('phone')||''),
+        'Service: '+(d.get('service')||''),
+        'Date: '+(d.get('date')||'Not specified'),
+        'Location: '+(d.get('location')||'Not specified'),
+        'Details: '+(d.get('details')||'Not specified'),
+        '',
+        'Thank you.'
+      ].join('\n');
+      document.getElementById('formStatus').textContent='Your email app should open with the enquiry prepared.';
+      window.location.href='mailto:emmadishmastersservices@gmail.com?subject='+encodeURIComponent('Service Quotation Request - EMMA Dish Masters')+'&body='+encodeURIComponent(body);
+    });
+  </script>
+</body>
+            </html>
